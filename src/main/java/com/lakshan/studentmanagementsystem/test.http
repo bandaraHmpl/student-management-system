@@ -2,6 +2,7 @@ POST http://localhost:8080/students
 Content-Type: application/json
 
 {
+  "studentNumber": "SC13554",
   "name": "Lakshan",
   "email": "lakshan@gmail.com",
   "course": "IT",

@@ -2,34 +2,47 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Student Management System</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<h1>Student Management System</h1>
+<div class="container">
+    <h1>Student Management System</h1>
 
-<form id="studentForm">
-    <input type="text" id="name" placeholder="Name" required>
-    <input type="email" id="email" placeholder="Email" required>
-    <input type="text" id="course" placeholder="Course" required>
-    <input type="number" id="age" placeholder="Age" required>
-    <button type="submit">Add Student</button>
-</form>
+    <form id="studentForm">
+        <input type="hidden" id="studentId">
 
-<table>
-    <thead>
-    <tr>
-        <th>ID</th>
-        <th>Name</th>
-        <th>Email</th>
-        <th>Course</th>
-        <th>Age</th>
-    </tr>
-    </thead>
-    <tbody id="studentTableBody"></tbody>
-</table>
+        <input type="text" id="studentNumber"
+               placeholder="Student Number (e.g. SC13554)"
+               pattern="SC[0-9]+"
+               title="Enter like SC13554 only"
+               required>
+
+        <input type="text" id="name" placeholder="Name" required>
+        <input type="email" id="email" placeholder="Email" required>
+        <input type="text" id="course" placeholder="Course" required>
+
+        <button type="submit">Save Student</button>
+    </form>
+
+    <h2>Student List</h2>
+
+    <input type="text" id="searchInput" placeholder="Search by Student Number..." onkeyup="searchStudents()">
+
+    <table>
+        <thead>
+        <tr>
+            <th>Student No</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Course</th>
+            <th>Actions</th>
+        </tr>
+        </thead>
+        <tbody id="studentTableBody"></tbody>
+    </table>
+</div>
 
 <script src="script.js"></script>
 </body>

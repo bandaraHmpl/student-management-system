@@ -1,40 +1,112 @@
 body {
     font-family: Arial, sans-serif;
-    margin: 40px;
+    background: #f4f4f4;
+    padding: 20px;
+    margin: 0;
 }
 
-h1 {
-    margin-bottom: 20px;
+.container {
+    width: 800px;
+    max-width: 95%;
+    margin: 30px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+h1, h2 {
+    text-align: center;
+    color: #333;
 }
 
 form {
-    margin-bottom: 30px;
+    display: grid;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+input, button {
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 6px;
+    box-sizing: border-box;
 }
 
 input {
-    display: block;
-    margin: 10px 0;
-    padding: 8px;
-    width: 250px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: 0.2s;
+}
+
+input:focus {
+    border-color: #4a90e2;
+    box-shadow: 0 0 5px rgba(74, 144, 226, 0.3);
 }
 
 button {
-    padding: 10px 16px;
+    border: none;
     cursor: pointer;
+    transition: 0.2s;
+}
+
+form button {
+    background-color: #4a90e2;
+    color: white;
+    font-weight: bold;
+}
+
+form button:hover {
+    background-color: #357ab8;
+}
+
+#searchInput {
+    width: 100%;
+    margin-bottom: 15px;
 }
 
 table {
-    border-collapse: collapse;
     width: 100%;
-    max-width: 700px;
-}
-
-th, td {
-    border: 1px solid #ccc;
-    padding: 10px;
-    text-align: left;
+    border-collapse: collapse;
+    background: white;
+    overflow: hidden;
+    border-radius: 8px;
 }
 
 th {
-    background-color: #f4f4f4;
+    background-color: #4a90e2;
+    color: white;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+tr:hover {
+    background-color: #f1f7ff;
+}
+
+.edit-btn {
+    background-color: orange;
+    color: white;
+    margin-right: 5px;
+}
+
+.edit-btn:hover {
+    background-color: darkorange;
+}
+
+.delete-btn {
+    background-color: red;
+    color: white;
+}
+
+.delete-btn:hover {
+    background-color: darkred;
 }
